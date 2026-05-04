@@ -1,0 +1,353 @@
+/* #region base style */
+
+ul, ol {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin: 0;
+  padding: 0;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+body {
+color: #2e2f42;
+font-family: "Roboto", sans-serif; 
+background-color: #fff;
+}
+
+a{
+    text-decoration: none;
+    color: #2e2f42; 
+}
+
+.h1 {
+font: 700 56px / 1.07 "Roboto", sans-serif;
+letter-spacing: 0.02em;
+text-align: center;
+color: #fff;
+}
+
+.h2 {
+font: 700 36px / 1.11;
+letter-spacing: 0.02em;
+text-align: center;
+color: #2e2f42;    
+}
+
+.h3 {
+font: 500 20px / 1.2;
+letter-spacing: 0.02em;
+text-align: left;
+color: #2e2f42;
+}
+
+.container {
+    max-width: 1158px;
+    margin: 0 auto;  
+    padding: 0 15px; 
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  border: 0;
+  padding: 0;
+  
+  white-space: nowrap;
+  clip-path: inset(100%);
+  clip: rect(0 0 0 0);
+  overflow: hidden;
+}
+/* #endregion base style */
+
+/* #region header style */
+.header {
+    border-bottom: 1px solid #e7e9fc;
+}
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    margin-left: auto;
+    align-items: center; 
+}
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+}
+
+.nav-menu-list {
+display: flex;
+align-items: center;
+justify-content: flex-start;
+flex-direction: row;
+gap: 40px;
+}
+
+.nav-menu-link {
+display: block;
+font: 500 16px / 1.5 "Roboto", sans-serif;
+letter-spacing: 0.02em;
+color: #2e2f42;
+padding: 24px 0;
+}
+.nav-menu-link:hover,
+.nav-menu-link:active {
+ color: #404bbf;
+}
+/* #endregion header style */
+
+/* #region logo style */
+.header-logo {
+    padding: 24px 0;
+    margin-right: 76px;
+}
+
+.logo {
+display: block;
+font: 700 18px / 1.17 "Raleway", sans-serif;
+letter-spacing: 0.03em;
+text-transform: uppercase;
+color: #4d5ae5;
+align-items: center;
+}
+
+.logo-dark {
+color: #2e2f42;
+}
+
+.logo-light {
+color: #f4f4fd;
+}
+/* #endregion logo style */
+ 
+/* #region address style */
+.address-list {
+    margin-right: auto;
+    display: flex;
+    gap: 40px;
+}
+.address-item {
+display: block;
+font: 400 16px / 1.5 "Roboto", sans-serif; 
+letter-spacing: 0.02em;
+color: #2e2f42;
+align-items: center;
+padding: 24px 0;
+font-style: normal;
+}
+.address-item:hover,
+.address-item:active {
+ color: #404bbf;
+}
+   
+/* #endregion address style */
+
+/* #region hero style */
+.hero {
+background: #2e2f42;
+padding: 188px 0px;
+}
+
+.hero-title {
+/* color: #fff;
+max-width: 496px;
+width: 100%;
+margin: 0 auto;  
+margin-bottom: 48px; */
+
+font: 700 56px / 1.07 "Roboto", sans-serif;
+letter-spacing: 0.02em;
+text-align: center;
+color: #fff;
+max-width: 496px;
+margin: 0 auto;
+margin-bottom: 48px;
+}
+
+.btn {
+font: 500 16px / 1.5 "Roboto", sans-serif;
+letter-spacing: 0.04em;
+color: #fff;
+
+display: flex;
+align-items: center;
+/* flex-direction: row; */
+margin: 0 auto;
+padding: 16px 32px;
+border: none;
+
+border-radius: 4px;
+
+box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.15);
+background: #404bbf;
+}
+.btn:hover,
+.btn:focus {
+    background-color: #4d5ae5;
+}
+/* #endregion hero style */
+
+/* #region features style */
+.features {
+    padding: 120px 0;
+}
+
+.features-title {
+    width: calc((100% - 72px)/4);
+}
+
+.features-list {
+    display: flex;
+    gap: 24px;
+}
+
+.features-heading {
+font: 500 20px / 1.2 "Roboto", sans-serif;
+letter-spacing: 0.02em;
+color: #2e2f42;
+margin-bottom: 8px;
+}
+
+.features-text {
+font: 400 16px / 1.5 "Roboto", sans-serif;
+letter-spacing: 0.02em;
+/* color: #d9d9d9; */
+}
+/* #endregion features style */
+
+/* #region team style */
+.team {
+   background: #f4f4fd;
+   padding: 120px 0 ; 
+}
+
+.team-title {
+font: 700 36px / 1.11 "Roboto", sans-serif;
+letter-spacing: 0.02em;
+text-align: center;
+color: #2e2f42;
+margin-bottom: 72px;
+}
+
+.team-box {
+display: block;
+border-radius: 0 0 4px 4px;
+padding-inline: 0px;
+width: 264px;
+width: calc((100% - 72px) / 4);
+
+box-shadow: 0 2px 1px 0 rgba(46, 47, 66, 0.08), 0 1px 1px 0 rgba(46, 47, 66, 0.16), 0 1px 6px 0 rgba(46, 47, 66, 0.08);
+background: #fff;
+}
+.team-list {
+    display: flex;
+    gap: 24px;
+}
+
+.team-img {
+    display: block;
+    background: #f4f4fd;
+    width: 264px;  
+}
+
+.team-name {
+font: 500 20px / 1.2 "Roboto", sans-serif;
+letter-spacing: 0.02em;
+text-align: center;
+color: #2e2f42;
+margin-bottom: 8px;
+}
+
+.team-job {
+font: 400 16px / 1.5 "Roboto", sans-serif;
+letter-spacing: 0.02em;
+text-align: center;
+/* color: #d9d9d9; */
+text-align: center;
+}
+
+.card-content {
+    padding: 32px 16px;
+}
+/* #endregion team */
+
+/* #region portfolio */
+.portfolio{
+    padding: 120px 0;
+}
+
+.portfolio-title {
+font: 700 36px / 1.11111 "Roboto", sans-serif;
+letter-spacing: 0.02em;
+text-align: center;
+color: #2e2f42;
+margin-bottom: 72px;
+}
+.project-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 48px 24px;  
+}
+
+.project-box {
+display: block;
+width: calc((100% - 48px) / 3); 
+}
+
+.project-img {
+display: block;
+width: 100%;
+}
+
+.project-content {
+border-bottom: 1px solid #e7e9fc;
+border-left: 1px solid #e7e9fc;
+border-right: 1px solid #e7e9fc;
+padding-block: 32px;
+padding-inline: 16px;
+}
+
+.project-title {
+    color: #2e2f42;
+    margin-bottom: 8px;
+}
+
+.project-text {
+font: 400 16px / 1.5 "Roboto", sans-serif;
+letter-spacing: 0.02em;
+/* color: #d9d9d9; */
+}
+/* #endregion portfolio */
+
+/* #region footer */
+.footer {
+    background-color: #2e2f42;
+    padding: 100px 0;
+}
+
+.footer-content {
+font: 400 16px / 1.5 "Roboto", sans-serif;
+letter-spacing: 0.02em;
+color: #f4f4fd;
+max-width:264px;
+width: 100%;
+margin-top: 16px;
+}
+
+/* #endregion footer */
